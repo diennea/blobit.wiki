@@ -82,6 +82,9 @@ Checklist:
 - You need to have your OSSRH credentials written in settings.xml
 - You need to have a valid GPG Private Key
 
+## Deploy release to GitHub and create release page
+- Upload target/herddb-services-xxx.zip to GitHub "tag" page for $TAG
+- Write a summary of news and noteworthy
 
 ```
 mvn release:perform -DreleaseProfiles=ossrh -Darguments='-DskipTests=true' 
