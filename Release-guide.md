@@ -87,5 +87,5 @@ mvn release:perform -DreleaseProfiles=ossrh -Darguments='-DskipTests=true'
 ```
 
 ## Deploy release to GitHub and create release page
-- Upload target/herddb-services-xxx.zip to GitHub "tag" page for $TAG
+- Upload target/blobit-services-xxx.zip to GitHub "tag" page for $TAG
 - Write a summary of news and noteworthy
